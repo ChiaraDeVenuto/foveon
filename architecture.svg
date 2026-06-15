@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" font-family="system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#d946ef"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="yellowGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <filter id="glow">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect width="900" height="620" rx="12" fill="url(#bg)"/>
+
+  <!-- Title -->
+  <text x="450" y="40" text-anchor="middle" fill="#f1f5f9" font-size="20" font-weight="bold">Foveon — Architecture</text>
+
+  <!-- USER -->
+  <rect x="360" y="60" width="180" height="50" rx="25" fill="url(#blueGrad)" filter="url(#glow)"/>
+  <text x="450" y="90" text-anchor="middle" fill="#fff" font-size="14" font-weight="bold">👤 User Browser</text>
+
+  <!-- Frontend Box -->
+  <rect x="300" y="140" width="300" height="200" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.5" filter="url(#glow)"/>
+  <text x="450" y="165" text-anchor="middle" fill="#3b82f6" font-size="13" font-weight="bold">FRONTEND (React + Vite + TS + Tailwind)</text>
+  <line x1="310" y1="175" x2="590" y2="175" stroke="#334155" stroke-width="1"/>
+  <text x="450" y="195" text-anchor="middle" fill="#94a3b8" font-size="11">📊 Speed Test · 👁️ Peripheral · 🚀 RSVP</text>
+  <text x="450" y="215" text-anchor="middle" fill="#94a3b8" font-size="11">📈 Analysis · 🎯 Drills · 📊 Dashboard</text>
+  <rect x="360" y="235" width="180" height="28" rx="14" fill="#334155" stroke="#475569" stroke-width="1"/>
+  <text x="450" y="253" text-anchor="middle" fill="#cbd5e1" font-size="11">API Client → /api/*</text>
+
+  <!-- Arrow: Frontend → Backend -->
+  <line x1="450" y1="340" x2="450" y2="380" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Backend Box -->
+  <rect x="300" y="385" width="300" height="220" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.5" filter="url(#glow)"/>
+  <text x="450" y="410" text-anchor="middle" fill="#a855f7" font-size="13" font-weight="bold">BACKEND (Python + FastAPI)</text>
+  <line x1="310" y1="420" x2="590" y2="420" stroke="#334155" stroke-width="1"/>
+
+  <!-- 3 Agents inside backend -->
+  <rect x="320" y="435" width="260" height="35" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="345" y="457" fill="#60a5fa" font-size="11" font-weight="bold">🔍 Agent 1</text>
+  <text x="440" y="457" fill="#94a3b8" font-size="11">Pattern Analyzer</text>
+
+  <rect x="320" y="478" width="260" height="35" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="345" y="500" fill="#c084fc" font-size="11" font-weight="bold">🧠 Agent 2</text>
+  <text x="440" y="500" fill="#94a3b8" font-size="11">Coach → Foundry IQ</text>
+
+  <rect x="320" y="521" width="260" height="35" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="345" y="543" fill="#4ade80" font-size="11" font-weight="bold">🎯 Agent 3</text>
+  <text x="440" y="543" fill="#94a3b8" font-size="11">Drill Generator</text>
+
+  <!-- Foundry IQ Box (right side) -->
+  <rect x="640" y="140" width="220" height="130" rx="10" fill="#0f172a" stroke="url(#purpleGrad)" stroke-width="1.5" filter="url(#glow)"/>
+  <text x="750" y="165" text-anchor="middle" fill="#a855f7" font-size="12" font-weight="bold">🏭 Foundry IQ</text>
+  <line x1="650" y1="175" x2="850" y2="175" stroke="#334155" stroke-width="1"/>
+  <text x="750" y="195" text-anchor="middle" fill="#94a3b8" font-size="10">Knowledge Base</text>
+  <text x="750" y="215" text-anchor="middle" fill="#94a3b8" font-size="10">6 Speed Reading Techniques</text>
+  <text x="750" y="235" text-anchor="middle" fill="#94a3b8" font-size="10">Scientific Citations</text>
+  <text x="750" y="255" text-anchor="middle" fill="#64748b" font-size="9">Rayner 1998 · Carver 1990 · Just 1980</text>
+
+  <!-- Arrow: Agent 2 to Foundry IQ -->
+  <line x1="580" y1="495" x2="635" y2="240" stroke="#a855f7" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrow)" opacity="0.7"/>
+
+  <!-- GitHub Copilot / Dev Tools box -->
+  <rect x="640" y="300" width="220" height="90" rx="10" fill="#0f172a" stroke="url(#yellowGrad)" stroke-width="1.5" filter="url(#glow)"/>
+  <text x="750" y="325" text-anchor="middle" fill="#eab308" font-size="12" font-weight="bold">🛠️ Dev Tools</text>
+  <line x1="650" y1="335" x2="850" y2="335" stroke="#334155" stroke-width="1"/>
+  <text x="750" y="355" text-anchor="middle" fill="#94a3b8" font-size="10">GitHub Copilot / OpenCode</text>
+  <text x="750" y="375" text-anchor="middle" fill="#94a3b8" font-size="10">VS Code + AI-assisted dev</text>
+
+  <!-- GitHub Box -->
+  <rect x="640" y="420" width="220" height="80" rx="10" fill="#0f172a" stroke="url(#greenGrad)" stroke-width="1.5" filter="url(#glow)"/>
+  <text x="750" y="445" text-anchor="middle" fill="#22c55e" font-size="12" font-weight="bold">📦 GitHub Repository</text>
+  <line x1="650" y1="455" x2="850" y2="455" stroke="#334155" stroke-width="1"/>
+  <text x="750" y="475" text-anchor="middle" fill="#94a3b8" font-size="10">Public repo · README</text>
+  <text x="750" y="492" text-anchor="middle" fill="#94a3b8" font-size="10">Demo Video (YouTube/Vimeo)</text>
+
+  <!-- Data Store label -->
+  <text x="450" y="600" text-anchor="middle" fill="#64748b" font-size="10">Mock mode default · No API keys required for demo</text>
+</svg>
